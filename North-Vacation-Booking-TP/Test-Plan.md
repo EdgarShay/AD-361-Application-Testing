@@ -37,9 +37,9 @@ The application will be tested using different testing levels and techniques. Th
 
 **Testing levels:**
 
-- **Component testing:** Test individual features, such as the date picker and guest counter.
-- **Integration testing:** Check that the booking form connects correctly with the booking list.
-- **System testing:** Test the complete application from the user's point of view.
+- **Component testing:** It test individual features, such as the date picker and guest counter.
+- **Integration testing:** Checks that the booking form connects correctly with the booking list.
+- **System testing:** It test the complete application from the user's point of view.
 - **Acceptance testing:** Verify that the application meets the user's needs and requirements.
 
 **Test techniques:**
