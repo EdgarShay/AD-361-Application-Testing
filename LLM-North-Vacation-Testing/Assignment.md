@@ -89,7 +89,7 @@ The general prompt did not specifically identify:
 
 ### Contextual Prompt
 
-> Act as a software test engineer with experience in functional testing and test design.
+- Act as a software test engineer with experience in functional testing and test design.
 >
 > Your task is to create 10 test ideas for the North Vacation Booking application. Help me identify important test scenarios, boundary conditions, invalid inputs, and pricing risks.
 >
